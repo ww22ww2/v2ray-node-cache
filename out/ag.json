@@ -1,0 +1,67 @@
+{
+  "log": {
+    "level": "warn"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 10808
+    }
+  ],
+  "outbounds": [
+    {
+      "tag": "p1",
+      "server": "38.99.82.25",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      },
+      {
+        "domain_suffix": [
+          "cn",
+          "baidu.com",
+          "bdstatic.com",
+          "doubao.com",
+          "feishu.cn",
+          "feishu.net",
+          "qq.com",
+          "tencent.com",
+          "weixin.qq.com",
+          "aliyun.com",
+          "aliyuncs.com",
+          "taobao.com",
+          "tmall.com",
+          "jd.com",
+          "bilibili.com",
+          "zhihu.com",
+          "workbuddy.ai",
+          "workbuddy.cn",
+          "tgalileo.com",
+          "volces.com",
+          "volcengine.com",
+          "bytedance.com",
+          "byteimg.com",
+          "douyin.com",
+          "getquark.com"
+        ],
+        "outbound": "direct"
+      }
+    ],
+    "final": "p1",
+    "auto_detect_interface": true
+  }
+}
