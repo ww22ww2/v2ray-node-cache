@@ -1,0 +1,49 @@
+name: refresh-nodes
+
+on:
+  schedule:
+    # 每天 23:30 UTC = 北京时间 07:30
+    - cron: "30 23 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-nodes
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 安装 sing-box
+        run: |
+          set -e
+          TAG=$(curl -fsSL https://api.github.com/repos/SagerNet/sing-box/releases/latest \
+            | python3 -c "import json,sys;print(json.load(sys.stdin)['tag_name'])")
+          VER=${TAG#v}
+          echo "sing-box $TAG"
+          curl -fsSL -o sb.tar.gz \
+            "https://github.com/SagerNet/sing-box/releases/download/${TAG}/sing-box-${VER}-linux-amd64.tar.gz"
+          tar -xzf sb.tar.gz
+          sudo install -m 755 "sing-box-${VER}-linux-amd64/sing-box" /usr/local/bin/sing-box
+          sing-box version
+
+      - name: 刷新节点并生成配置
+        run: python3 refresh_linux.py
+
+      - name: 提交结果
+        run: |
+          git config user.name "node-refresher"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A out proxy cache
+          if git diff --cached --quiet; then
+            echo "没有变化，跳过提交"
+          else
+            git commit -m "refresh $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
