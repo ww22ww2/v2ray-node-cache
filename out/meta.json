@@ -1,48 +1,48 @@
 {
-  "generated_at": "2026-12-29T09:01:11Z",
+  "generated_at": "2026-12-30T03:48:01Z",
   "count": 6,
   "nodes": [
     {
-      "proto": "ss",
-      "name": "🇺🇸[www.v2nodes.com] ss-US-1626... #3",
-      "host": "38.99.82.25",
-      "port": 19999,
-      "speed_kbps": 1337.0
+      "proto": "hysteria2",
+      "name": "🎅35@oneclickvpnkeys",
+      "host": "62.210.124.146",
+      "port": 22000,
+      "speed_kbps": 2048.3
     },
     {
       "proto": "ss",
-      "name": "🇬🇧[www.v2nodes.com] ss-GB-1625...",
-      "host": "172.99.190.13",
+      "name": "🇺🇸[www.v2nodes.com] ss-US-1627... #5",
+      "host": "216.106.176.112",
       "port": 19999,
-      "speed_kbps": 1265.8
+      "speed_kbps": 1107.8
     },
     {
       "proto": "ss",
-      "name": "🇨🇦[www.v2nodes.com] ss-CA-1626... #1",
-      "host": "178.93.212.63",
+      "name": "🇨🇦[www.v2nodes.com] ss-CA-1625... #5",
+      "host": "178.93.212.72",
       "port": 19999,
-      "speed_kbps": 1257.9
-    },
-    {
-      "proto": "ss",
-      "name": "🇬🇧[www.v2nodes.com] ss-GB-1602...",
-      "host": "185.176.206.9",
-      "port": 19999,
-      "speed_kbps": 1244.1
-    },
-    {
-      "proto": "ss",
-      "name": "🇬🇧[www.v2nodes.com] ss-GB-1615... #1",
-      "host": "38.114.120.221",
-      "port": 19999,
-      "speed_kbps": 1242.2
+      "speed_kbps": 1069.1
     },
     {
       "proto": "ss",
       "name": "🇨🇦[www.v2nodes.com] ss-CA-1625... #4",
       "host": "178.93.212.153",
       "port": 19999,
-      "speed_kbps": 1240.3
+      "speed_kbps": 1056.0
+    },
+    {
+      "proto": "ss",
+      "name": "🇨🇦[www.v2nodes.com] ss-CA-1625... #3",
+      "host": "178.93.212.117",
+      "port": 19999,
+      "speed_kbps": 1048.3
+    },
+    {
+      "proto": "ss",
+      "name": "🇨🇦[www.v2nodes.com] ss-CA-1626...",
+      "host": "178.93.212.18",
+      "port": 19999,
+      "speed_kbps": 1047.8
     }
   ]
 }

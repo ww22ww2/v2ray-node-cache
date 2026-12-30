@@ -13,7 +13,7 @@
   "outbounds": [
     {
       "tag": "p1",
-      "server": "185.176.206.9",
+      "server": "178.93.212.153",
       "server_port": 19999,
       "type": "shadowsocks",
       "method": "aes-256-gcm",
