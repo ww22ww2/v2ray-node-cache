@@ -1,48 +1,48 @@
 {
-  "generated_at": "2027-01-01T04:04:00Z",
+  "generated_at": "2027-01-02T03:44:35Z",
   "count": 6,
   "nodes": [
-    {
-      "proto": "ss",
-      "name": "🇬🇧[www.v2nodes.com] ss-GB-1626...",
-      "host": "158.173.134.9",
-      "port": 19999,
-      "speed_kbps": 1254.1
-    },
-    {
-      "proto": "ss",
-      "name": "🇬🇧[www.v2nodes.com] ss-GB-1627...",
-      "host": "172.99.190.111",
-      "port": 19999,
-      "speed_kbps": 1216.6
-    },
-    {
-      "proto": "ss",
-      "name": "🇬🇧[www.v2nodes.com] ss-GB-1625... #2",
-      "host": "172.99.190.149",
-      "port": 19999,
-      "speed_kbps": 1214.9
-    },
-    {
-      "proto": "vless",
-      "name": "🇬🇧[www.v2nodes.com] vless-GB-1... #2",
-      "host": "57.129.131.200",
-      "port": 4443,
-      "speed_kbps": 1213.3
-    },
-    {
-      "proto": "ss",
-      "name": "🇺🇸[www.v2nodes.com] ss-US-1627... #4",
-      "host": "216.106.176.112",
-      "port": 19999,
-      "speed_kbps": 1212.3
-    },
     {
       "proto": "ss",
       "name": "🇬🇧[www.v2nodes.com] ss-GB-1625... #3",
       "host": "149.7.16.66",
       "port": 19999,
-      "speed_kbps": 1209.2
+      "speed_kbps": 1595.3
+    },
+    {
+      "proto": "ss",
+      "name": "🇬🇧[www.v2nodes.com] ss-GB-1625... #4",
+      "host": "172.99.190.64",
+      "port": 19999,
+      "speed_kbps": 1569.6
+    },
+    {
+      "proto": "ss",
+      "name": "🇬🇧[www.v2nodes.com] ss-GB-1615...",
+      "host": "142.202.51.22",
+      "port": 19999,
+      "speed_kbps": 1469.0
+    },
+    {
+      "proto": "ss",
+      "name": "🇫🇷 法国 | FRA #3",
+      "host": "79.127.134.243",
+      "port": 19999,
+      "speed_kbps": 1462.7
+    },
+    {
+      "proto": "ss",
+      "name": "🇬🇧[www.v2nodes.com] ss-GB-1625... #5",
+      "host": "38.114.120.191",
+      "port": 19999,
+      "speed_kbps": 1458.9
+    },
+    {
+      "proto": "ss",
+      "name": "🏳[www.v2nodes.com] ss- #8",
+      "host": "38.114.120.221",
+      "port": 19999,
+      "speed_kbps": 1454.7
     }
   ]
 }

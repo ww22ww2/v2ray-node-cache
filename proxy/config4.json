@@ -13,10 +13,11 @@
   "outbounds": [
     {
       "tag": "p1",
-      "server": "57.129.131.200",
-      "server_port": 4443,
-      "type": "vless",
-      "uuid": "d300b913-0df9-47f9-a3eb-fec6bb879872"
+      "server": "79.127.134.243",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
       "type": "direct",
